@@ -3,19 +3,19 @@
 nt=64 # DON'T FORGET TO CHANGE !!!
 
 ens_name="1664b704115x181411a"
-masses=("0.073037")
+masses=("0.07")
 mas_len=${#masses[@]}
 
-prefix="hisqtuncheck"
+prefix="hisqtun"
 
-xq_arr=("1980")
+xq_arr=("2000")
 sinks_arr=("PION_5")
 
-# mom_arr=("p000")
-mom_arr=("p100" "p110")
+mom_arr=("p000")
+# mom_arr=("p100" "p110")
 
-# source1="CORNER"
-source1="CORNER/momentum"
+source1="CORNER"
+# source1="CORNER/momentum"
 
 source2="CORNER"
 
@@ -25,7 +25,7 @@ sinkop1="identity"
 sinkop2="identity"
 
 first=101
-last=600
+last=500
 
 # output_dir="/home/trimis/spec_data"
 # data_dir="/home/trimis/spec_data"

@@ -1,13 +1,13 @@
 #!/bin/bash
 
-ens_name="16128b719156x348992a"
+ens_name="1664b704115x181411a"
 
 src="cw"
-prefix="hisqtuncheck"
+prefix="hisqtun"
 taste="PION_5"
 
-xq="4000"
-mass="0.072277"
+xq="2000"
+mass="0.07"
 
 mom="p110"
 
@@ -18,9 +18,9 @@ fitdir="/home/yannis/Physics/LQCD/spec_data/l${ens_name}" # LAPTOP
 dir=${fitdir} # LAPTOP
 
 tdatamin=0
-tdatamax=64
+tdatamax=32
 tstep=1
-tp=128
+tp=64
 n_states=2
 m_states=1
 sn="1.0"
@@ -32,15 +32,15 @@ priors="no_priors"
 opp="yes"
 
 tmin_min=0
-tmin_max=44
+tmin_max=27
 tmin_step=1
 
-tmax_min=44
-tmax_max=44
+tmax_min=27
+tmax_max=27
 tmax_step=1
 
-tmin_one=14
-tmax_one=44
+tmin_one=19
+tmax_one=27
 
 specdata_file="${dir}/${prefix}${mom}${src}${ens_name}_xq${xq}_m${mass}m${mass}${taste}.specdata"
 

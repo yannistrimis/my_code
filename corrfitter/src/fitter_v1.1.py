@@ -23,18 +23,18 @@ def make_prior(N,M):
 
     if N == 0 or N == 1 :
 
-        prior['log(an)'] = gv.log(gv.gvar(N*['760.0(10000.0)']))
-        prior['log(dEn)'] = gv.log(gv.gvar(N*['0.17(10000.0)']))
+        prior['log(an)'] = gv.log(gv.gvar(N*['1550.0(10000.0)']))
+        prior['log(dEn)'] = gv.log(gv.gvar(N*['0.38(10000.0)']))
 
     elif N == 2 :
 
-        prior['log(an)'] = gv.log(gv.gvar(['760.0(10000.0)', '500.0(10000.0)']))
-        prior['log(dEn)'] = gv.log(gv.gvar(['0.17(10000.0)', '0.12(10000.0)']))
+        prior['log(an)'] = gv.log(gv.gvar(['1550.0(10000.0)', '500.0(10000.0)']))
+        prior['log(dEn)'] = gv.log(gv.gvar(['0.38(10000.0)', '0.3(10000.0)']))
 
     if M == 0 or M == 1 :
 
-        prior['log(ao)'] = gv.log(gv.gvar(M*['200.0(10000.0)']))
-        prior['log(dEo)'] = gv.log(gv.gvar(M*['0.23(10000.0)']))
+        prior['log(ao)'] = gv.log(gv.gvar(M*['400.0(10000.0)']))
+        prior['log(dEo)'] = gv.log(gv.gvar(M*['0.47(10000.0)']))
 
     elif M == 2 :
 
