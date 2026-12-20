@@ -8,21 +8,21 @@ cluster="fnal"
 n_of_ens=5
 
 nx=16
-nt=16
+nt=48
 
-beta_arr=(6.76 6.77 6.77 6.77 6.78)
-beta_name_arr=("676000" "677000" "677000" "677000" "678000")
+beta=6.9
+beta_name="6900"
 
-xi_0_arr=(0.92 0.84 0.92 1 0.92)
-xi_0_name_arr=("092000" "084000" "092000" "100000" "092000")
+xi_0_arr=(2.58 2.60 2.62 2.64 2.66)
+xi_0_name_arr=("2580" "2600" "2620" "2640" "2660")
 
 stream="a"
 
 sbatch_time="20:00:00"
-sbatch_nodes=2
+sbatch_nodes=4
 sbatch_ntasks_per_node=NA # MAY OR MAY NOT BE RELEVANT
-sbatch_ntasks=64 # IN HYPER_SL32 EACH SUBLAT SHOULD HAVE MULTIPLE OF 32 POINTS
-sbatch_jobname_arr=("x09e1" "x09e2" "x09e3" "x09e4" "x09e5")
+sbatch_ntasks=128 # IN HYPER_SL32 EACH SUBLAT SHOULD HAVE MULTIPLE OF 32 POINTS
+sbatch_jobname_arr=("x3b69e1" "x3b69e2" "x3b69e3" "x3b69e4" "x3b69e5")
 
 n_of_sub=2
 n_of_lat=300
@@ -31,9 +31,6 @@ n_of_lat=300
 for (( i_ens=0; i_ens<${n_of_ens}; i_ens++ )); do
 
 # SUBSTITUTE ARRAY ELEMENTS HERE, IF ANY
-
-beta=${beta_arr[${i_ens}]}
-beta_name=${beta_name_arr[${i_ens}]}
 
 xi_0=${xi_0_arr[${i_ens}]}
 xi_0_name=${xi_0_name_arr[${i_ens}]}
