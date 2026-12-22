@@ -4,17 +4,17 @@
 # IF MULTIPLE DIRECTORIES ARE NEEDED, THE USER CAN CREATE ARRAYS
 # FOR THE CHANGING PARAMETERS.
 
-cluster="fnal"
-n_of_ens=5
+cluster="nersc"
+n_of_ens=1
 
-nx=16
-nt=48
+nx=20
+nt=28
 
-beta=6.9
-beta_name="6900"
+beta=8.3196
+beta_name="83196"
 
-xi_0_arr=(2.58 2.60 2.62 2.64 2.66)
-xi_0_name_arr=("2580" "2600" "2620" "2640" "2660")
+xi_0_arr=(3.6537)
+xi_0_name_arr=("36537")
 
 stream="a"
 
@@ -22,10 +22,10 @@ sbatch_time="20:00:00"
 sbatch_nodes=4
 sbatch_ntasks_per_node=NA # MAY OR MAY NOT BE RELEVANT
 sbatch_ntasks=128 # IN HYPER_SL32 EACH SUBLAT SHOULD HAVE MULTIPLE OF 32 POINTS
-sbatch_jobname_arr=("x3b69e1" "x3b69e2" "x3b69e3" "x3b69e4" "x3b69e5")
+sbatch_jobname_arr=("x4e17")
 
-n_of_sub=2
-n_of_lat=300
+n_of_sub=5
+n_of_lat=1000
 
 
 for (( i_ens=0; i_ens<${n_of_ens}; i_ens++ )); do
