@@ -4,8 +4,8 @@
 cluster=nersc
 
 init_seed=1158
-n_of_lat=1
-n_of_sub=1
+n_of_lat=5000
+n_of_sub=5
 
 nx=20
 ny=20
@@ -35,7 +35,6 @@ u0=1.0 # THIS IS !=1 FOR 1-LOOP SYMANZIK
 qhb_steps=1
 
 stream="a"
-
 ensemble="2028b83196x36537a"
 lat_name="l2028b83196x36537a"
 out_name="out2028b83196x36537a"
@@ -49,8 +48,8 @@ submit_dir="/global/cfs/projectdirs/m1416/yannis_puregauge/submits/subgenl2028b8
 
 executable="su3_ora_symzk0_a_dbl_crayintel_20250404"
 
-sbatch_time="01:00:00"
-sbatch_nodes="2"
-sbatch_ntasks="224"
+sbatch_time="20:00:00"
+sbatch_nodes="1"
+sbatch_ntasks="56"
 sbatch_jobname="x4e17"
 

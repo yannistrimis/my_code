@@ -4,8 +4,8 @@
 cluster=nersc
 
 init_seed=1158
-n_of_lat=1
-n_of_sub=1
+n_of_lat=5000
+n_of_sub=5
 
 nx=20
 ny=20
@@ -49,8 +49,8 @@ submit_dir="/global/cfs/projectdirs/m1416/yannis_puregauge/submits/subgenl20160b
 
 executable="su3_ora_symzk0_a_dbl_crayintel_20250404"
 
-sbatch_time="01:00:00"
-sbatch_nodes="2"
-sbatch_ntasks="256"
+sbatch_time="20:00:00"
+sbatch_nodes="4"
+sbatch_ntasks="400"
 sbatch_jobname="x4e0"
 
