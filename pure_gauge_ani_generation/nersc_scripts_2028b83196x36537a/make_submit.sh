@@ -59,6 +59,8 @@ cat <<EOF > ${submit_dir}/submit_script.sb
 #SBATCH --time=${sbatch_time}
 #SBATCH --nodes=${sbatch_nodes}
 #SBATCH --ntasks=${sbatch_ntasks}
+#SBATCH --ntasks-per-node=112
+#SBATCH --cpus-per-task=2
 #SBATCH --constraint=cpu
 #SBATCH --job-name=${sbatch_jobname}
 
