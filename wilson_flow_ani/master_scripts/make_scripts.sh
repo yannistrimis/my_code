@@ -5,31 +5,31 @@
 # FOR THE CHANGING PARAMETERS.
 
 cluster="nersc"
-n_of_ens=5
+n_of_ens=4
 
 nx=20
 nt=160
 
-beta_name="7433"
-xi_0_name_arr=("68500" "68570" "69000" "70000" "71000")
+beta_name="83196"
+xi_0_name="36537"
 stream="a"
 
-xi_f=8.0
-xi_f_name="800"
+xi_f_arr=(3.6 3.8 4.0 4.2)
+xi_f_name_arr=("3600" "3800" "4000" "4200")
 
-flow_action="zeuthen"
+flow_action="wilson"
 exp_order="16"
 dt="0.0078125"
-stoptime="5.0" # CAREFUL!!!
+stoptime="14.0" # CAREFUL!!!
 
 sbatch_time="20:00:00"
 sbatch_nodes=2 # MAY OR MAY NOT BE RELEVANT
 sbatch_ntasks_per_node=NA # MAY OR MAY NOT BE RELEVANT
 sbatch_ntasks=256 # IN HYPER_SL32 EACH SUBLAT SHOULD HAVE MULTIPLE OF 32 POINTS
-sbatch_jobname_arr=("zf68500" "zf68570" "zf69000" "zf70000" "zf71000")
+sbatch_jobname_arr=("fs1" "fs2" "fs3" "fs4")
 
-n_of_sub=4
-n_of_lat=500
+n_of_sub=1
+n_of_lat=600
 first_lattice=101
 traj_step=1
 
@@ -37,7 +37,8 @@ for (( i_ens=0; i_ens<${n_of_ens}; i_ens++ )); do
 
 # SUBSTITUTE ARRAY ELEMENTS HERE, IF ANY
 
-xi_0_name=${xi_0_name_arr[${i_ens}]}
+xi_f=${xi_f_arr[${i_ens}]}
+xi_f_name=${xi_f_name_arr[${i_ens}]}
 
 sbatch_jobname=${sbatch_jobname_arr[${i_ens}]}
 
