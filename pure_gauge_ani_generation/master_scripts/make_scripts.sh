@@ -7,25 +7,25 @@
 cluster="nersc"
 n_of_ens=1
 
-nx=20
-nt=28
+nx=32
+nt=246
 
-beta=8.3196
-beta_name="83196"
+beta=7.0
+beta_name="7000"
 
-xi_0_arr=(3.6537)
-xi_0_name_arr=("36537")
+xi_0_arr=(3.5)
+xi_0_name_arr=("3500")
 
 stream="a"
 
-sbatch_time="20:00:00"
+sbatch_time="01:00:00"
 sbatch_nodes=4
 sbatch_ntasks_per_node=NA # MAY OR MAY NOT BE RELEVANT
-sbatch_ntasks=128 # IN HYPER_SL32 EACH SUBLAT SHOULD HAVE MULTIPLE OF 32 POINTS
-sbatch_jobname_arr=("x4e17")
+sbatch_ntasks=492 # IN HYPER_SL32 EACH SUBLAT SHOULD HAVE MULTIPLE OF 32 POINTS
+sbatch_jobname_arr=("wt0")
 
-n_of_sub=5
-n_of_lat=1000
+n_of_sub=1
+n_of_lat=1
 
 
 for (( i_ens=0; i_ens<${n_of_ens}; i_ens++ )); do
